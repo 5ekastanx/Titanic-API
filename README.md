@@ -1,7 +1,5 @@
 # Titanic API
 
-[English version](README.md)
-
 Небольшой REST API, который предсказывает вероятность выживания пассажира Титаника.
 Модель: простая нейросеть на PyTorch. API написан на FastAPI и запускается в Docker.
 
